@@ -140,3 +140,4 @@ code,.logline{font-family:ui-monospace,"Cascadia Mono",Consolas,"Courier New",mo
 td.logline{border-left:0;background:none;padding:8px}
 .board td code,.rt td code{background:var(--soft);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
 @media(min-width:900px){.hero{background:#dfe2e4}.hero .v3{left:34%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);mask-image:linear-gradient(90deg,transparent,#000 14%)}.htxt{width:min(400px,36%)}}
+@media(min-width:601px){.embed .stage{height:min(50vh,600px);min-height:340px}}
