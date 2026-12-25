@@ -139,3 +139,4 @@ code,.logline{font-family:ui-monospace,"Cascadia Mono",Consolas,"Courier New",mo
 .logline{background:var(--soft);border-left:4px solid var(--red);border-radius:4px;padding:10px 14px;overflow-wrap:anywhere;line-height:1.6;margin:8px 0}
 td.logline{border-left:0;background:none;padding:8px}
 .board td code,.rt td code{background:var(--soft);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+@media(min-width:900px){.hero{background:#dfe2e4}.hero .v3{left:34%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);mask-image:linear-gradient(90deg,transparent,#000 14%)}.htxt{width:min(400px,36%)}}
